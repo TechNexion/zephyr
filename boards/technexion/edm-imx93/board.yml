@@ -1,0 +1,6 @@
+board:
+  name: edm_imx93
+  full_name: TechNexion EDM-iMX93
+  vendor: technexion
+  socs:
+    - name: mimx9352
