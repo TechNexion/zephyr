@@ -1,0 +1,6 @@
+board:
+  name: pico_imx93
+  vendor: technexion
+  full_name: TechNexion PICO-iMX93
+  socs:
+    - name: mimx9352

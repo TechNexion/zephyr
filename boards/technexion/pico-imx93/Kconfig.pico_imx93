@@ -1,0 +1,6 @@
+# Copyright 2026 TechNexion
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_PICO_IMX93
+  select SOC_MIMX9352_M33 if BOARD_PICO_IMX93_MIMX9352_M33
+  select SOC_PART_NUMBER_MIMX9352DVVXM
