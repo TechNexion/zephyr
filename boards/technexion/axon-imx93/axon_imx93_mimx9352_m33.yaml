@@ -1,0 +1,16 @@
+# Copyright 2026 TechNexion
+# SPDX-License-Identifier: Apache-2.0
+
+identifier: axon_imx93/mimx9352/m33
+name: TechNexion AXON-iMX93 M33
+type: mcu
+arch: arm
+toolchain:
+  - zephyr
+  - cross-compile
+ram: 128
+flash: 128
+supported:
+  - gpio
+  - uart
+vendor: technexion
